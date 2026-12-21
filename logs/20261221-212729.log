@@ -1,0 +1,9 @@
+2026-12-21 21:27:29,666-__main__-DEBUG:Starting FAANG data retrieval process for META, AAPL, AMZN, NFLX, GOOG with interval '1h' over period '5d'.
+2026-12-21 21:27:30,103-__main__-DEBUG:yFinance Data extraction successful.
+2026-12-21 21:27:30,106-__main__-DEBUG:yFinance CSV File 20261221-212729.csv generated in Staging folder.
+2026-12-21 21:27:30,106-__main__-DEBUG:Archived: 20261220-173652.csv to ./data/archive/20261220-173652.csv
+2026-12-21 21:27:30,106-__main__-DEBUG:yFinance CSV File 20261221-212729.csv moved to data folder.
+2026-12-21 21:27:30,106-__main__-DEBUG:FAANG data retrieval process completed.
+2026-12-21 21:27:30,108-__main__-DEBUG:Successfully read the CSV file ./data/20261221-212729.csv
+2026-12-21 21:27:30,147-__main__-DEBUG:Plot generated from CSV file.
+2026-12-21 21:27:30,379-__main__-INFO:Plot saved to file ./data/plots/20261221-212729.png
