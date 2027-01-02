@@ -1,0 +1,9 @@
+2027-01-02 18:51:36,899-__main__-DEBUG:Starting FAANG data retrieval process for META, AAPL, AMZN, NFLX, GOOG with interval '1h' over period '5d'.
+2027-01-02 18:51:37,467-yfinance-ERROR:
+1 Failed download:
+2027-01-02 18:51:37,467-yfinance-ERROR:['META']: OperationalError('database is locked')
+2027-01-02 18:51:37,469-__main__-ERROR:Validation Error: Downloaded data contains NaN values.
+2027-01-02 18:51:37,469-__main__-DEBUG:FAANG data retrieval process completed.
+2027-01-02 18:51:37,471-__main__-DEBUG:Successfully read the CSV file ./data/20270101-204033.csv
+2027-01-02 18:51:37,509-__main__-DEBUG:Plot generated from CSV file.
+2027-01-02 18:51:37,674-__main__-INFO:Plot saved to file ./data/plots/20270101-204033.png
